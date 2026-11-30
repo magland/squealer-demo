@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: >-
+  squealer-demo: a browser implementation of the Squealer
+message: >-
+  If you use this software, please cite it using the metadata
+  in this file.
+type: software
+authors:
+  - given-names: Jeremy
+    family-names: Magland
+    affiliation: Flatiron Institute
+repository-code: 'https://github.com/magland/squealer-demo'
+url: 'https://magland.github.io/squealer-demo/'
+abstract: >-
+  A browser implementation of the Squealer of Gelman, Jaffe,
+  Carlson and Greengard (arXiv:2606.29842). The user grabs a
+  fitted curve and drags it; the parameters follow as the
+  posterior mode constrained to pass through the held point,
+  and the drop in log posterior drives an audible squeal.
+  Per-parameter and per-point panels show where the cost
+  comes from. Three examples are included: golf putting,
+  a serial dilution assay and a Gaussian process fit to body
+  temperature readings (the latter two with reconstructed
+  models and simulated data).
+keywords:
+  - Bayesian model checking
+  - sonification
+  - model misfit
+  - interactive visualization
+  - Gaussian process
+license: Apache-2.0
+version: 0.1.0
+references:
+  - type: article
+    title: >-
+      The Squealer: sensification of model exploration and
+      model misfit
+    authors:
+      - family-names: Gelman
+        given-names: Andrew
+      - family-names: Jaffe
+        given-names: Andrew H.
+      - family-names: Carlson
+        given-names: Eliot
+      - family-names: Greengard
+        given-names: Philip
+    year: 2026
+    identifiers:
+      - type: other
+        value: 'arXiv:2606.29842'
+    url: 'https://arxiv.org/abs/2606.29842'
