@@ -4,6 +4,8 @@ A browser implementation of the Squealer from Gelman, Jaffe, Carlson and Greenga
 
 Live: https://magland.github.io/squealer-demo/ (deployed from `main` by GitHub Actions).
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24699352 (all versions; v0.1.0 is https://doi.org/10.5281/zenodo.24699353).
+
 Starting from the best-fit curve g(x | θ̂), the user grabs the curve at any point and drags it. The parameters follow as the most probable values for which the curve passes through the held point: θ* maximizes log p(θ | y) subject to g(x_j | θ*) = y_j. This is the limit σ* → 0 of the paper's pseudo-data method, without the lag of a soft pull and without a σ* to choose. On release the point stays as a pin, so the curve stays put and later grabs build on it; pins can be dragged or released (right-click). At most as many pins as parameters hold at once; a further grab releases the oldest.
 
 The constrained mode is found by an augmented Lagrangian with warm-started Nelder-Mead inner steps (about 5 ms per drag step for golf). Constraints are scaled by the posterior sd of g(x_j) from a Laplace approximation at θ̂. If no θ passes through all pins, the curve gets as close as it can and the app reports the miss.

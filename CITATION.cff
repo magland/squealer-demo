@@ -30,6 +30,7 @@ keywords:
   - Gaussian process
 license: Apache-2.0
 version: 0.1.0
+doi: '10.5281/zenodo.24699352'
 references:
   - type: article
     title: >-
